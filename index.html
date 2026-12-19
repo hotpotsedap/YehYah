@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matahari888 | Maklumat Platform</title>
+<link rel="icon" href="assets/logo.webp" type="image/webp">
+<style>
+:root{--ink:#182234;--muted:#627085;--accent:#324c9e;--soft:#f0f3fb;--line:#e1e5ed;--gold:#c8891d}
+*{box-sizing:border-box}
+body{margin:0;background:white;color:var(--ink);font:15px/1.6 Arial,sans-serif}
+a{color:var(--accent);text-decoration:none}
+button{font:inherit;cursor:pointer}
+header{border-bottom:1px solid var(--line)}
+nav{max-width:1280px;margin:auto;height:68px;padding:0 28px;display:flex;align-items:center;gap:24px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
+.brand img{width:39px;height:39px;border-radius:10px;background:#142037;object-fit:contain;padding:2px}
+.nav-links{display:flex;gap:22px;margin-left:auto;font-size:13px}
+.nav-links a{color:var(--muted)}
+.independent{font-size:12px;background:var(--soft);color:var(--accent);border-radius:6px;padding:5px 8px}
+main{max-width:1220px;margin:auto;padding:40px 24px 50px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 260px;align-items:center;gap:52px;background:linear-gradient(110deg,#f7f9ff,#fff);border:1px solid #e8edf6;border-radius:24px;padding:35px 45px}
+h1{font-size:54px;letter-spacing:-2px;line-height:1.08;margin:0 0 13px;font-weight:750}
+h2{font-size:23px;letter-spacing:-.4px;margin:0 0 13px}
+h3{font-size:17px;margin:0 0 8px}
+p{margin:0 0 13px}
+.muted,small{color:var(--muted)}
+.kicker{color:var(--accent);font-weight:bold;font-size:15px;margin-bottom:3px}
+.hero-logo{width:100%;aspect-ratio:1;max-width:230px;justify-self:end;background:linear-gradient(150deg,#23375d,#111b30);border-radius:44px;padding:17px;object-fit:contain;box-shadow:0 18px 34px #10203b29}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:425px;text-align:center;margin:23px 0 10px}
+.stat{padding:3px 8px}
+.stat+.stat{border-left:1px solid #d8dfed}
+.stat strong,.stat small{display:block}
+.stat strong{font-size:20px}
+.stat small{font-size:12px}
+.demo{border:1px solid #eadbb9;color:#735621;background:#fff8e9;border-radius:8px;padding:8px 12px;font-size:12px;max-width:520px}
+.cta-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:20px 0 9px}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-width:220px;padding:13px 24px;background:var(--accent);border-radius:9px;color:white;font-weight:bold}
+.action,.arrow{background:#fff;border:1px solid #d8dfed;color:var(--accent);border-radius:9px;padding:10px 15px}
+.cta:hover,.action:hover,.arrow:hover{filter:brightness(.94)}
+.note{color:var(--muted);font-size:12px;margin:0}
+.columns{display:grid;grid-template-columns:minmax(0,1fr) 288px;gap:36px;margin-top:36px;align-items:start}
+.content{min-width:0}
+.section{padding:0 0 28px;margin:0 0 28px;border-bottom:1px solid var(--line)}
+.row-title{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.controls{display:flex;gap:7px}
+.arrow{font-size:21px;padding:0 13px}
+.gallery{display:flex;gap:12px;overflow:auto;scroll-snap-type:x mandatory;padding:5px 0 9px;scrollbar-width:thin}
+.gallery button{flex:0 0 82%;padding:0;border:0;overflow:hidden;scroll-snap-align:start;border-radius:13px;background:#171717;cursor:zoom-in}
+.gallery img{display:block;width:100%;height:auto}
+.side-card{border:1px solid var(--line);border-radius:16px;padding:21px;margin-bottom:16px}
+.age-label{display:inline-grid;place-items:center;width:52px;height:52px;border:2px solid var(--ink);border-radius:9px;font-size:19px;font-weight:bold;flex-shrink:0}
+.age-row{display:flex;align-items:center;gap:14px}
+.side-dark{background:#18283f;color:white;border:0}
+.side-dark p,.side-dark small{color:#d6dfec}
+.side-dark .platform{display:flex;gap:7px;flex-wrap:wrap;margin:15px 0}
+.platform span{border:1px solid #ffffff45;border-radius:6px;padding:4px 12px;font-size:13px}
+.data-box{border:1px solid var(--line);border-radius:12px;padding:18px}
+.data-box p:last-child{margin:0}
+.warning{background:#fff8e9;color:#735621;padding:12px;border-radius:8px;font-size:13px}
+.rating-grid{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;align-items:center;margin:20px 0}
+.score{font-size:48px;letter-spacing:-1px;font-weight:750;line-height:1.1}
+.stars{color:var(--gold);font-size:21px;letter-spacing:1px}
+.bar{display:grid;grid-template-columns:14px 1fr 30px;gap:8px;align-items:center;color:var(--muted);font-size:11px;margin:7px 0}
+.track{height:8px;background:#ecedf3;border-radius:5px;overflow:hidden}
+.fill{height:100%;background:var(--accent);border-radius:5px}
+.review{display:flex;gap:13px;padding:17px 0;border-top:1px solid var(--line)}
+.avatar{background:var(--soft);color:var(--accent);width:38px;height:38px;display:grid;place-items:center;border-radius:12px;font-weight:bold;flex-shrink:0}
+.review strong{font-size:12px;color:#735621}
+.review p{margin:7px 0 0}
+footer{background:#f6f8fb;text-align:center;color:var(--muted);font-size:12px;padding:22px}
+dialog{border:0;border-radius:16px;padding:12px;background:#15233b;width:min(1120px,95vw)}
+dialog::backdrop{background:#111a2acc}
+dialog img{display:block;width:100%;border-radius:10px}
+dialog button{display:block;margin:0 0 8px auto;border:0;border-radius:7px;background:white;padding:7px 12px}
+@media(max-width:840px){
+nav{height:59px;padding:0 15px;gap:10px}.nav-links{display:none}.independent{margin-left:auto;font-size:10px}
+main{padding:18px 13px 30px}
+.hero{padding:22px 17px;gap:13px;grid-template-columns:minmax(0,1fr) 83px;border-radius:16px}
+.hero-logo{grid-column:2;grid-row:1;align-self:start;border-radius:18px;padding:5px}
+h1{font-size:29px;letter-spacing:-.8px}.kicker{font-size:13px}
+.hero-copy{display:contents}.hero-head{grid-column:1;grid-row:1;min-width:0}
+.hero-stats{grid-column:1/-1;grid-row:2}
+.stats{margin:14px 0 9px}.stat strong{font-size:18px}.stat small{font-size:11px}
+.cta-row{margin-top:13px;justify-content:center}.cta{min-width:0;width:100%}
+.action{padding:8px 13px}.note{text-align:center}
+.columns{display:flex;flex-direction:column;gap:15px;margin-top:26px}.content,.sidebar{width:100%}
+.sidebar{display:grid;grid-template-columns:1fr;gap:0}
+.gallery button{flex-basis:90%}
+h2{font-size:21px}.section{margin-bottom:22px;padding-bottom:22px}
+.rating-grid{grid-template-columns:105px minmax(0,1fr);gap:15px}.score{font-size:34px}
+}
+@media(min-width:841px){.hero-copy{min-width:0}.sidebar{position:relative}}
+</style>
+</head>
+<body>
+<header>
+<nav>
+<div class="brand"><img src="assets/logo.webp" alt="Logo Matahari888">Matahari888</div>
+<div class="nav-links"><a href="#preview">Pratonton</a><a href="#about">Maklumat</a><a href="#reviews">Ulasan</a></div>
+<span class="independent">Laman maklumat mandiri</span>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="hero-copy">
+<div class="hero-head">
+<h1>Matahari888</h1>
+<p class="kicker">Platform permainan dalam talian</p>
+<p class="muted">Permainan dewasa · 18+</p>
+</div>
+<div class="hero-stats">
+<div class="stats">
+<div class="stat"><strong>4.8/5 ★</strong><small>Rating contoh</small></div>
+<div class="stat"><strong>599k+</strong><small>Muat turun contoh</small></div>
+<div class="stat"><strong>18+</strong><small>Had umur</small></div>
+</div>
+<p class="demo">Angka demo untuk pratonton — bukan statistik sebenar yang disahkan.</p>
+<div class="cta-row">
+<a class="cta" href="https://mataharivip.net/signup/?rf=gooet505" target="_blank" rel="noopener noreferrer">Daftar Sekarang ↗</a>
+<button class="action" id="share">↗ Share</button>
+<button class="action" id="save" aria-pressed="false">＋ Simpan</button>
+</div>
+<p class="note">Laman pendaftaran luar · Bukan pemasangan aplikasi.</p>
+</div>
+</div>
+<img class="hero-logo" src="assets/logo.webp" alt="Logo Matahari888">
+</section>
+
+<div class="columns">
+<div class="content">
+<section class="section" id="preview">
+<div class="row-title"><h2>App Preview</h2><div class="controls"><button class="arrow" id="previous" aria-label="Sebelumnya">‹</button><button class="arrow" id="next" aria-label="Seterusnya">›</button></div></div>
+<p class="muted">Bahan promosi yang dibekalkan, bukan tangkapan skrin aplikasi.</p>
+<div class="gallery" id="gallery">
+<button aria-label="Lihat Welcome Bonus"><img src="assets/banner-1.webp" alt="Welcome Bonus"></button>
+<button aria-label="Lihat Special Bonus"><img src="assets/banner-2.webp" alt="Special Bonus"></button>
+<button aria-label="Lihat Everyday Rebate"><img src="assets/banner-3.webp" alt="Everyday Rebate"></button>
+<button aria-label="Lihat 365 Bonus"><img src="assets/banner-4.webp" alt="365 Bonus"></button>
+</div>
+</section>
+
+<section class="section" id="about">
+<h2>Mengenai platform ini</h2>
+<p class="muted">Maklumat Matahari888 untuk pengguna dewasa. Semak syarat penggunaan dan kelayakan sebelum meneruskan ke laman pendaftaran.</p>
+<p><strong>Platform (akses web)</strong><br>Android &amp; iOS</p>
+<p class="note">Ketersediaan dan keserasian aplikasi asli belum disahkan.</p>
+</section>
+
+<section class="section" id="safety">
+<h2>Keselamatan dan privasi</h2>
+<p class="muted">Semak dasar privasi pengendali sebelum menyerahkan maklumat peribadi.</p>
+<div class="data-box"><p><strong>Maklumat keselamatan</strong></p><p class="muted">Maklumat keselamatan belum disahkan.</p><p class="warning">18+ sahaja. Permainan melibatkan wang mempunyai risiko kerugian. Tertakluk kepada undang-undang tempatan.</p></div>
+</section>
+
+<section id="reviews">
+<h2>Ratings &amp; Reviews</h2>
+<p class="demo">Contoh visual rating dan taburan penilaian, bukan data sebenar yang disahkan.</p>
+<div class="rating-grid">
+<div><div class="score">4.8/5</div><div class="stars">★★★★☆</div><small>Rating contoh</small></div>
+<div aria-label="Carta taburan demo">
+<div class="bar"><span>5</span><div class="track"><div class="fill" style="width:87%"></div></div><span>87%</span></div>
+<div class="bar"><span>4</span><div class="track"><div class="fill" style="width:9%"></div></div><span>9%</span></div>
+<div class="bar"><span>3</span><div class="track"><div class="fill" style="width:2%"></div></div><span>2%</span></div>
+<div class="bar"><span>2</span><div class="track"><div class="fill" style="width:1%"></div></div><span>1%</span></div>
+<div class="bar"><span>1</span><div class="track"><div class="fill" style="width:1%"></div></div><span>1%</span></div>
+</div>
+</div>
+<p class="demo">Contoh ayat ulasan di bawah bukan testimoni pengguna sebenar.</p>
+<div class="review"><div class="avatar">1</div><div><strong>CONTOH ULASAN</strong><p>“Terbaik servis sini.”</p></div></div>
+<div class="review"><div class="avatar">2</div><div><strong>CONTOH ULASAN</strong><p>“Susun atur kemas dan senang digunakan.”</p></div></div>
+<div class="review"><div class="avatar">3</div><div><strong>CONTOH ULASAN</strong><p>“Maklumat mudah difahami.”</p></div></div>
+<div class="review"><div class="avatar">4</div><div><strong>CONTOH ULASAN</strong><p>“Penerangan jelas dan mudah dirujuk.”</p></div></div>
+<div class="review"><div class="avatar">5</div><div><strong>CONTOH ULASAN</strong><p>“Puas hati dengan reka bentuk halaman.”</p></div></div>
+</section>
+</div>
+
+<aside class="sidebar">
+<div class="side-card">
+<div class="age-row"><span class="age-label">18+</span><div><h3>Untuk dewasa</h3><small>Permainan melibatkan risiko wang.</small></div></div>
+</div>
+<div class="side-card side-dark">
+<h3>Akses melalui peranti</h3>
+<p>Maklumat akses web:</p>
+<div class="platform"><span>Android</span><span>iOS</span></div>
+<small>Ketersediaan aplikasi asli belum disahkan.</small>
+</div>
+<div class="side-card">
+<h3>Pautan pendaftaran</h3>
+<p class="muted">Pendaftaran dilakukan di laman luar, bukan melalui gedung aplikasi.</p>
+</div>
+</aside>
+</div>
+</main>
+<footer>© Matahari888 · Halaman maklumat mandiri, bukan gedung aplikasi rasmi.</footer>
+<dialog id="zoom" aria-label="Pratonton banner"><button id="close">Tutup ✕</button><img id="large" alt="Pratonton banner"></dialog>
+<script>
+const $=id=>document.getElementById(id),g=$("gallery");
+$("previous").onclick=()=>g.scrollBy({left:-g.clientWidth*.82,behavior:"smooth"});
+$("next").onclick=()=>g.scrollBy({left:g.clientWidth*.82,behavior:"smooth"});
+g.querySelectorAll("button").forEach(b=>b.onclick=()=>{$("large").src=b.firstElementChild.src;$("large").alt=b.firstElementChild.alt;$("zoom").showModal()});
+$("close").onclick=()=>$("zoom").close();
+$("share").onclick=async()=>{
+ if(location.protocol==="file:")return alert("Buka melalui hosting untuk berkongsi.");
+ try{if(navigator.share)await navigator.share({title:document.title,url:location.href});else prompt("Salin pautan:",location.href)}
+ catch(e){if(e.name!=="AbortError")prompt("Salin pautan:",location.href)}
+};
+let saved=false;
+try{saved=localStorage.getItem("appSaved")==="1"}catch(e){}
+function render(){$("save").textContent=saved?"✓ Disimpan":"＋ Simpan";$("save").setAttribute("aria-pressed",String(saved))}
+$("save").onclick=()=>{saved=!saved;try{localStorage.setItem("appSaved",saved?"1":"0")}catch(e){}render()};
+render();
+</script>
+</body>
+</html>
